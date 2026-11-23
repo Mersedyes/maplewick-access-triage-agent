@@ -1,0 +1,9 @@
+Employee ID,Name,Email,Department,Manager,Type,Status
+E1001,Priya Shah,priya.shah@example.com,Sales,Dana Cole,Employee,Active
+E1002,Marcus Lee,marcus.lee@example.com,Finance,Helen Ortiz,Employee,Active
+E1003,Sofia Reyes,sofia.reyes@example.com,Marketing,Tom Becker,Employee,Active
+E1004,Daniel Kim,daniel.kim@example.com,Engineering,Raj Patel,Employee,Active
+E1005,Olivia Grant,olivia.grant@example.com,Customer Support,Dana Cole,Employee,On Leave
+E1006,Ben Carter,ben.carter@example.com,Engineering,Raj Patel,Contractor,Active
+E1007,Aisha Noor,aisha.noor@example.com,Operations,Helen Ortiz,Employee,Active
+E1008,Liam Walsh,liam.walsh@example.com,Operations,Helen Ortiz,Employee,Active

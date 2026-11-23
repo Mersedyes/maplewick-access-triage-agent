@@ -1,0 +1,17 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Office lock and temp files
+~$*
+*.tmp
+
+# Never commit secrets or local config
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
