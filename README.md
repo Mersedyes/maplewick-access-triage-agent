@@ -120,6 +120,10 @@ Ten requests the agent hadn't seen during the build, scored against a rule set b
 
 See [AI-USE.md](AI-USE.md).
 
+## License
+
+© 2026 Mersedyes Livingston. Licensed under [CC BY 4.0](LICENSE). You may reuse and adapt this material with credit. Zapier and Gmail screenshots show those products' interfaces; the product names belong to their owners.
+
 ## Author
 
 **Mersedyes Livingston**, MBA 601, University of Southern Indiana, Fall 2026
