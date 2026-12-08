@@ -117,3 +117,7 @@ Ten requests the agent hadn't seen during the build, scored against a rule set b
 ## AI use
 
 See [AI-USE.md](AI-USE.md).
+
+## Author
+
+**Mersedyes Livingston**, MBA 601, University of Southern Indiana, Fall 2026
