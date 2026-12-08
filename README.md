@@ -1,6 +1,6 @@
 # Maplewick Access Triage Agent
 
-An AI agent, built in Zapier Agents, that triages software access requests for an IT help desk. It finds the requester in the employee directory, applies an eight-rule access policy, drafts a reply for an analyst to review (it never sends one), and logs every decision for audit.
+An AI agent, built in Zapier Agents, that triages software access requests for an IT help desk. It finds the requester in the employee directory, applies a nine-rule access policy (eight decision rules plus setup time), drafts a reply for an analyst to review (it never sends one), and logs every decision for audit.
 
 > **Fictional company, fictional data.** Maplewick Software, its employees and its policies were invented for graduate coursework (USI MBA, Fall 2026). The business problem comes from real help desk experience. All email addresses use the reserved `example.com` and `maplewick.example` domains.
 
